@@ -20,7 +20,8 @@ def play_notification() -> bool:
         [
             "/usr/bin/mpv",
             "--no-video",
-            "--realy-quiet",
+            "--really-quiet",
+            "--volume=80",
             str(AUDIO_FILE)
         ],
         env=environment,
